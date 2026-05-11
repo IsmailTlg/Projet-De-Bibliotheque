@@ -1,0 +1,212 @@
+:root {
+    --bg-dark: #121212;         
+    --card-bg: #1e1e1e;        
+    --gold: #d4af37;          
+    --text-gray: #b0b0b0;       
+    --accent: #e67e22;         
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--bg-dark);
+    color: white;
+    margin: 0;
+    direction: ltr; 
+}
+
+header{
+    background: gold;
+    border-radius: 2px;
+    margin: 20px 0 20px 0;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 0.7fr 4fr 1fr 1fr 1fr;
+    position: sticky;
+    top: 0;
+    border: white solid;
+    border-radius: 10px;
+}
+input{
+    border: solid gold 1px;
+    border-radius: 10px;
+    width: 600px;
+    height: 34px;
+    margin: 12px 0 12px 0;
+    background-color: #333;
+    color: azure;
+}
+#icon{
+    width: 50px;
+}
+#imgicon{
+    padding-left: 10px;
+}
+input:focus{
+    border: 3px solid gold;
+    outline:none;
+}
+.hbutton{
+    margin-top: 12px;
+    width: 100px;
+    height: 30px;
+    background-color: gold;
+    border: none;
+    color: black;
+    border-radius: 10px;
+}
+.hbutton:hover{
+    opacity: 0.6;
+    cursor: pointer; 
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+
+.book-card {
+    background: var(--card-bg);
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.book-cover img {
+    width: 220px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.book-info h2 {
+    color: white;
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+.details-list p {
+    color: var(--text-gray);
+    margin: 10px 0;
+}
+
+.details-list i {
+    color: gold;
+    width: 25px;
+}
+
+
+.action-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: gold;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.sidebar {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.sidebar h3 {
+    color: gold;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    padding: 10px 0;
+    color: var(--text-gray);
+    border-bottom: 1px solid #222;
+    cursor: pointer;
+}
+
+.sidebar ul li:hover { color: white; }
+
+.related-books {
+    grid-column: 1 / -1; 
+    margin-top: 40px;
+}
+
+.section-title {
+    color: gold;
+    border-right: 4px solid gold;
+    padding-right: 15px;
+    margin: 0 0 20px 30px;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+
+.book-item {
+    background: var(--card-bg);
+    padding: 15px;
+    margin-left: 40px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    border: 1px solid #333;
+}
+
+.book-item:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+}
+
+.book-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.book-item h4 {
+    font-size: 0.9rem;
+    margin: 10px 0 5px 0;
+    color: white;
+}
+
+.book-item p {
+    color: gold;
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin: 0;
+}
